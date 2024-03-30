@@ -1,1 +1,1 @@
-![](C:\Users\Nikita\AppData\Local\Temp\Rar$DIa9756.25827\Screenshot 2024-03-26 164133.png)
+,
